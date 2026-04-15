@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neural-core"
+version = "0.1.0"
+description = "Memory & commitment engine for AI agents — SQLite-backed recall, full-text search, and deadline tracking."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Jessie", email = "34312037@qq.com"},
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+keywords = ["ai-agent", "memory", "commitment", "sqlite", "llm"]
+requires-python = ">=3.9"
+
+[project.scripts]
+neural-core = "neural_core.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/neural-core"
+Repository = "https://github.com/yourusername/neural-core"
+Issues = "https://github.com/yourusername/neural-core/issues"
